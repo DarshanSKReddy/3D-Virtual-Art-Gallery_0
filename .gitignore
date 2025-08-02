@@ -1,0 +1,7 @@
+# Exclude the Node.js modules directory
+node_modules/
+
+# Exclude any editor or OS files
+.DS_Store
+.vscode/
+npm-debug.log

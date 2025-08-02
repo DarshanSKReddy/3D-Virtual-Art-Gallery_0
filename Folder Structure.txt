@@ -1,0 +1,14 @@
+/my-art-gallery
+|-- /assets
+|   |-- /artwork
+|   |   |-- starry_night.jpg
+|   |   |-- mona_lisa.jpg
+|   |-- /textures
+|   |   |-- wood_floor.jpg
+|   |   |-- concrete_wall.jpg
+|-- index.html
+|-- main.js
+|-- style.css
+|-- .gitignore
+|-- README.md
+|-- LICENSE
